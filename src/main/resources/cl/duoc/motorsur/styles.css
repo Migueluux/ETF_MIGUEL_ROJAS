@@ -1,0 +1,35 @@
+.root {
+    -fx-font-family: "Segoe UI", sans-serif;
+    -fx-background-color: #f3f5f7;
+}
+
+.header {
+    -fx-background-color: #1e2d3d;
+}
+
+.title {
+    -fx-text-fill: white;
+    -fx-font-size: 18px;
+    -fx-font-weight: bold;
+}
+
+.section-title {
+    -fx-font-weight: bold;
+    -fx-text-fill: #1e2d3d;
+    -fx-padding: 6 0 0 0;
+}
+
+.btn-primary {
+    -fx-background-color: #2b6cb0;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+}
+
+.btn-danger {
+    -fx-background-color: #c53030;
+    -fx-text-fill: white;
+}
+
+.footer {
+    -fx-background-color: #e2e8f0;
+}

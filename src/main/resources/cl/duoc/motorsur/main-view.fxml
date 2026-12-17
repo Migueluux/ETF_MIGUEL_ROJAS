@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="cl.duoc.motorsur.controller.MainController">
+    <top>
+        <VBox spacing="10" styleClass="header">
+            <padding><Insets top="14" right="16" bottom="12" left="16"/></padding>
+            <Label text="Taller Mecánico MotorSur — Gestión de Vehículos" styleClass="title"/>
+            <HBox spacing="10" alignment="CENTER_LEFT">
+                <TextField fx:id="txtBuscar" promptText="Buscar por patente, RUT o nombre de propietario..." HBox.hgrow="ALWAYS"/>
+                <Button text="Nuevo" onAction="#onNuevo" styleClass="btn-primary"/>
+                <Button text="Editar" onAction="#onEditar"/>
+                <Button text="Eliminar" onAction="#onEliminar" styleClass="btn-danger"/>
+            </HBox>
+        </VBox>
+    </top>
+
+    <center>
+        <TableView fx:id="tablaVehiculos">
+            <columns>
+                <TableColumn fx:id="colPatente" text="Patente" prefWidth="95"/>
+                <TableColumn fx:id="colTipo" text="Tipo" prefWidth="115"/>
+                <TableColumn fx:id="colPropietario" text="Propietario" prefWidth="250"/>
+                <TableColumn fx:id="colMarcaModelo" text="Marca / Modelo" prefWidth="190"/>
+                <TableColumn fx:id="colEstado" text="Estado" prefWidth="130"/>
+                <TableColumn fx:id="colCosto" text="Costo Estimado ($)" prefWidth="140"/>
+            </columns>
+        </TableView>
+    </center>
+
+    <bottom>
+        <HBox styleClass="footer">
+            <padding><Insets top="8" right="16" bottom="8" left="16"/></padding>
+            <Label fx:id="lblMensaje" text="Listo"/>
+        </HBox>
+    </bottom>
+</BorderPane>
